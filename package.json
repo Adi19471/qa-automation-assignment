@@ -1,0 +1,30 @@
+{
+  "name": "qa-automation-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript UI tests for saucedemo.com (Part 1) and a record comparison utility (Part 2)",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=ui",
+    "test:data": "playwright test --project=data-compare",
+    "compare": "tsx data-compare/src/cli.ts",
+    "report": "playwright show-report",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.8",
+    "eslint": "10.17.0",
+    "eslint-plugin-playwright": "2.12.3",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.3"
+  }
+}

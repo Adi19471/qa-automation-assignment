@@ -1,0 +1,10 @@
+node_modules/
+
+# Playwright output (reports, screenshots, traces)
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Local configuration
+.env
