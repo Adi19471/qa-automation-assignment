@@ -23,6 +23,8 @@ export default defineConfig(
       'playwright/no-wait-for-timeout': 'error',
       'playwright/no-networkidle': 'error',
       'playwright/no-force-option': 'error',
+      // Page object methods named expect...() (e.g. inventoryPage.expectLoaded()) contain assertions.
+      'playwright/expect-expect': ['warn', { assertFunctionPatterns: ['^expect[A-Z]'] }],
     },
   },
 );
