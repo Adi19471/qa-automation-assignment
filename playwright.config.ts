@@ -22,7 +22,8 @@ export default defineConfig({
         headless: env.headless,
         // saucedemo marks its elements with data-test="...", so getByTestId() reads that attribute.
         testIdAttribute: 'data-test',
-        screenshot: 'only-on-failure',
+        // Full page, so values below the fold (e.g. checkout totals) are in the picture.
+        screenshot: { mode: 'only-on-failure', fullPage: true },
         trace: 'retain-on-failure',
       },
     },
